@@ -239,5 +239,3 @@ git clean -fd
 * Try rebasing instead of merging occasionally — to see the difference in commit history.
 
 ---
-
-Would y
